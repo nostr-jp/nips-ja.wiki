@@ -5,3 +5,4 @@ NIPs ユビキタス言語とは、NIPsを翻訳(英->日)する際、統一的�
 | Client                             | クライアント                        | Client                                                                  | 
 | interests list                     | 興味・関心リスト                    | インタレストリスト                                                        | 
 | Relay                              | リレー                              | Relay                                                                   | 
+| Delegation                         | 委任                               | 移譲
